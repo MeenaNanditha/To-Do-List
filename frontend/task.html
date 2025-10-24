@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskFlow — Tasks</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body
+    style="
+      background: #ffb6c1;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    "
+  >
+    <main
+      class="task-card"
+      style="
+        background: white;
+        width: 350px;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+        text-align: center;
+      "
+    >
+      <h1>TO-DO LIST</h1>
+
+      <form id="task-form" class="add-row">
+        <input id="task-input" placeholder="Add a new task..." />
+        <button type="submit">Add</button>
+      </form>
+
+      <section>
+        <h3>Tasks</h3>
+        <ul id="active-list" class="task-list"></ul>
+      </section>
+
+      <section>
+        <h3>Completed Tasks</h3>
+        <ul id="completed-list" class="task-list"></ul>
+      </section>
+
+      <div style="margin-top: 10px">
+        <div id="completed-count">Completed: 0 / 0</div>
+        <button id="btnLogout" class="small-btn" style="margin-top: 10px">
+          Logout
+        </button>
+      </div>
+    </main>
+
+    <script src="task.js"></script>
+  </body>
+</html>
